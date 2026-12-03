@@ -87,6 +87,16 @@ traces, and results you can check.
 *Discover Tokki's approach. See [release information](RELEASES.md) for current
 availability.*
 
+## Tokki Solutions Alternatives
+
+Explore context compaction, agent-to-agent handoffs, standalone and hosted
+execution, and mixed routes.
+
+[![Tokki coordinates context, agents and models through five configurations.](docs/assets/tokki-solutions-alternatives.png)](docs/assets/tokki-solutions-alternatives.svg)
+
+[Editable SVG](docs/assets/tokki-solutions-alternatives.svg) ·
+[AGILAB workflow diagrams and shared poster](https://github.com/ThalesGroup/agilab/blob/main/docs/source/architecture-five-minutes.rst)
+
 ## Token-cost teaser
 
 **Across two context-preparation tasks, the full input contained 11,989 tokens. Tokki’s compact input contained 1,736 — 85.5% fewer.** The September 17 benchmark counted the text an agent would receive for its operating instructions and for a repository overview. It used the `gpt-4o` tokenizer.

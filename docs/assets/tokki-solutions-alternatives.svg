@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1492" viewBox="0 0 1600 1492" xml:lang="en" role="img" aria-labelledby="figure-title figure-desc" fill="#182F42">
+<title id="figure-title">Tokki Solutions Alternatives</title>
+<desc id="figure-desc">Jean-Pierre MORARD shows Tokki receiving a task and context, preparing context, and dispatching work to agents and models. The result returns to Tokki. The orchestrator connects to five configurations. Token Killer compacts context and keeps full output available locally. Agent-to-agent coordinates a bounded handoff and a result. Standalone uses a local agent and model. Cloud coordinates a hosted model from the local workspace. Mix combines local and hosted execution. Each row gives a check for confirming what happened.</desc>
+<style>
+text { font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif; }
+.masthead-title { font-size: 64px; font-weight: 700; letter-spacing: -1.5px; fill: #FFF; }
+.masthead-lead { font-size: 28px; font-weight: 500; fill: #DCEAF3; }
+.byline { font-size: 22px; font-weight: 600; fill: #DCEAF3; }
+.column { font-size: 24px; font-weight: 700; fill: #364F64; }
+.setting { font-size: 34px; font-weight: 700; fill: currentColor; }
+.lead { font-size: 28px; font-weight: 700; }
+.detail { font-size: 23px; font-weight: 500; fill: #334B60; }
+.evidence { font-size: 28px; font-weight: 700; fill: #344D87; }
+.check { font-size: 22px; font-weight: 500; fill: #334B60; }
+.node-name { font-size: 20px; font-weight: 650; fill: currentColor; }
+.schema { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.note { font-size: 22px; font-weight: 500; fill: #42586E; }
+.flow-node { font-size: 30px; font-weight: 700; fill: #182F42; }
+.flow-primary { font-size: 35px; font-weight: 700; fill: #FFF; }
+.flow-detail { font-size: 24px; font-weight: 600; fill: #DCEAF3; }
+.flow-secondary { font-size: 22px; font-weight: 550; fill: #42586E; }
+.flow-arrow { font-size: 19px; font-weight: 700; fill: #42586E; }
+.flow-result { fill: #344D87; }
+</style>
+<rect width="1600" height="1492" fill="#F4F7FA"/>
+<rect width="1600" height="192" fill="#142D43"/>
+<path d="M0 191H1600" stroke="#BAD6E4" stroke-width="2"/>
+<rect x="86" y="44" width="7" height="108" rx="3.5" fill="#91CCD7"/>
+<text x="112" y="107" class="masthead-title" >Tokki Solutions Alternatives</text>
+<text x="114" y="149" class="masthead-lead" >See how Tokki routes work and coordinates execution.</text>
+<text x="1515" y="78" class="byline" text-anchor="end">Jean-Pierre MORARD</text>
+<g role="group" aria-label="Tokki orchestration">
+<rect x="119" y="215" width="1417" height="174" rx="20" fill="#FCFDFE" stroke="#C4D4E1" stroke-width="2"/>
+<rect x="150" y="257" width="270" height="88" rx="14" fill="#EAF1F6"/>
+<text x="285" y="309" class="flow-node" text-anchor="middle">Task + context</text>
+<path d="M420 300H560m-9-6 9 6-9 6" fill="none" stroke="#526982" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="237" width="452" height="128" rx="15" fill="#142D43"/>
+<text x="796" y="292" class="flow-primary" text-anchor="middle">Tokki orchestrator</text>
+<text x="796" y="329" class="flow-detail" text-anchor="middle">Prepare context · Route work</text>
+<text x="1088" y="259" class="flow-arrow" text-anchor="middle">Dispatch</text>
+<path d="M1022 276h128m-9-6 9 6-9 6" fill="none" stroke="#526982" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1150 325H1025" fill="none" stroke="#344D87" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+<path d="M1034 319l-9 6 9 6" fill="none" stroke="#344D87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1088" y="351" class="flow-arrow flow-result" text-anchor="middle">Result</text>
+<rect x="1160" y="257" width="346" height="88" rx="14" fill="#EAF1F6"/>
+<text x="1333" y="295" class="flow-node" text-anchor="middle">Agents and models</text>
+<text x="1333" y="326" class="flow-secondary" text-anchor="middle">Local or hosted</text>
+<path d="M796 365v37q0 12-12 12H99q-12 0-12 12v897" fill="none" stroke="#8A9CC7" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<text x="149" y="448" class="column" >Configuration</text>
+<text x="639" y="448" class="column" >How it runs</text>
+<text x="1154" y="448" class="column" >What to verify</text>
+
+<path d="M87 563H119" stroke="#165D77" stroke-width="2.5"/><circle cx="87" cy="563" r="5.5" fill="#165D77" stroke="#F4F7FA" stroke-width="2"/>
+<g transform="translate(0 476)" color="#165D77">
+<rect x="119" y="0" width="1417" height="174" rx="20" fill="#E5F0F6" stroke="#B8D3E0" stroke-width="2"/>
+<path d="M603 30v114" stroke="#B8D3E0" stroke-width="2"/>
+<rect x="1112" y="25" width="396" height="124" rx="12" fill="#F9FAFE"/>
+<rect x="1133" y="49" width="4" height="75" rx="2" fill="#8A9CC7"/>
+<text x="149" y="50" class="setting" >Token Killer</text>
+<g class="schema" aria-hidden="true"><rect x="198" y="72" width="32" height="39" rx="5" fill="#FFF"/><path d="M205 84h18m-18 8h18m-18 8h12"/><rect x="204" y="77" width="32" height="39" rx="5" fill="#FFF"/><path d="M211 89h18m-18 8h18m-18 8h12"/><rect x="210" y="82" width="32" height="39" rx="5" fill="#FFF"/><path d="M217 94h18m-18 8h18m-18 8h12"/><path d="M266 101h166m-7 -5l7 5-7 5"/><rect x="474" y="85" width="28" height="34" rx="5" fill="#FFF"/><path d="M481 97h14m-14 8h14m-14 8h8"/></g><text x="225" y="145" class="node-name" text-anchor="middle">Full context</text><text x="490" y="145" class="node-name" text-anchor="middle">Compact input</text>
+<text x="639" y="78" class="lead" >Compact repeated context</text>
+<text x="639" y="112" class="detail" >Keep full output retrievable locally.</text>
+<text x="1154" y="78" class="evidence" >Input tokens</text>
+<text x="1154" y="112" class="check" >Compare on the same workload.</text>
+</g>
+<path d="M87 753H119" stroke="#126754" stroke-width="2.5"/><circle cx="87" cy="753" r="5.5" fill="#126754" stroke="#F4F7FA" stroke-width="2"/>
+<g transform="translate(0 666)" color="#126754">
+<rect x="119" y="0" width="1417" height="174" rx="20" fill="#E7F2EE" stroke="#B9D7CC" stroke-width="2"/>
+<path d="M603 30v114" stroke="#B9D7CC" stroke-width="2"/>
+<rect x="1112" y="25" width="396" height="124" rx="12" fill="#F9FAFE"/>
+<rect x="1133" y="49" width="4" height="75" rx="2" fill="#8A9CC7"/>
+<text x="149" y="50" class="setting" >Agent-to-agent</text>
+<g class="schema" aria-hidden="true"><rect x="203" y="83" width="41" height="36" rx="8" fill="#FFF"/><path d="M223.5 83v-7m-11 20h3m12 0h3m-14 8h10"/><path d="M265 93h168m-7 -5l7 5-7 5"/><path d="M265 108h168m-7 -5l7 5-7 5" transform="translate(698 0) scale(-1 1)" stroke-dasharray="4 5"/><rect x="469" y="83" width="41" height="36" rx="8" fill="#FFF"/><path d="M489.5 83v-7m-11 20h3m12 0h3m-14 8h10"/></g><text x="224" y="145" class="node-name" text-anchor="middle">Agent A</text><text x="490" y="145" class="node-name" text-anchor="middle">Agent B</text>
+<text x="639" y="78" class="lead" >Hand off a bounded task</text>
+<text x="639" y="112" class="detail" >Return the result with validation.</text>
+<text x="1154" y="78" class="evidence" >Handoff + result</text>
+<text x="1154" y="112" class="check" >Check scope and validation.</text>
+</g>
+<path d="M87 943H119" stroke="#38657F" stroke-width="2.5"/><circle cx="87" cy="943" r="5.5" fill="#38657F" stroke="#F4F7FA" stroke-width="2"/>
+<g transform="translate(0 856)" color="#38657F">
+<rect x="119" y="0" width="1417" height="174" rx="20" fill="#EAF1F6" stroke="#C1D3E0" stroke-width="2"/>
+<path d="M603 30v114" stroke="#C1D3E0" stroke-width="2"/>
+<rect x="1112" y="25" width="396" height="124" rx="12" fill="#F9FAFE"/>
+<rect x="1133" y="49" width="4" height="75" rx="2" fill="#8A9CC7"/>
+<text x="149" y="50" class="setting" >Standalone</text>
+<g class="schema" aria-hidden="true"><rect x="208" y="80" width="30" height="39" rx="5" fill="#FFF"/><path d="M215 92h16m-16 8h16m-16 8h10"/><path d="M266 102h129m-7 -5l7 5-7 5"/><rect x="413" y="74" width="147" height="53" rx="12" stroke-dasharray="5 5"/><rect x="433" y="82" width="41" height="36" rx="8" fill="#FFF"/><path d="M453.5 82v-7m-11 20h3m12 0h3m-14 8h10"/><rect x="507" y="83" width="35" height="35" rx="6" fill="#FFF"/><rect x="517" y="93" width="15" height="15" rx="2"/><path d="M518 83v-5m13 5v-5m11 16h5m-5 13h5m-16 11v5m-13-5v5m-11-16h-5m5-13h-5"/></g><text x="223" y="145" class="node-name" text-anchor="middle">Task</text><text x="489" y="145" class="node-name" text-anchor="middle">Local agent + model</text>
+<text x="639" y="78" class="lead" >One agent handles the task</text>
+<text x="639" y="112" class="detail" >Use a model on the local machine.</text>
+<text x="1154" y="78" class="evidence" >Local execution</text>
+<text x="1154" y="112" class="check" >Confirm where the model ran.</text>
+</g>
+<path d="M87 1133H119" stroke="#395B88" stroke-width="2.5"/><circle cx="87" cy="1133" r="5.5" fill="#395B88" stroke="#F4F7FA" stroke-width="2"/>
+<g transform="translate(0 1046)" color="#395B88">
+<rect x="119" y="0" width="1417" height="174" rx="20" fill="#EAEFF8" stroke="#C4D0E8" stroke-width="2"/>
+<path d="M603 30v114" stroke="#C4D0E8" stroke-width="2"/>
+<rect x="1112" y="25" width="396" height="124" rx="12" fill="#F9FAFE"/>
+<rect x="1133" y="49" width="4" height="75" rx="2" fill="#8A9CC7"/>
+<text x="149" y="50" class="setting" >Cloud</text>
+<g class="schema" aria-hidden="true"><rect x="202" y="83" width="44" height="30" rx="5" fill="#FFF"/><path d="M197 119h54M215 96l-4 3 4 3m18-6l4 3-4 3"/><path d="M266 102h166m-7 -5l7 5-7 5"/><path d="M475 117a10 10 0 0 1-1-20 15 15 0 0 1 28-4 12 12 0 0 1 6 24z" fill="#FFF"/></g><text x="224" y="145" class="node-name" text-anchor="middle">Local workspace</text><text x="490" y="145" class="node-name" text-anchor="middle">Hosted model</text>
+<text x="639" y="78" class="lead" >Use a hosted model</text>
+<text x="639" y="112" class="detail" >Coordinate from the local workspace.</text>
+<text x="1154" y="78" class="evidence" >Hosted execution</text>
+<text x="1154" y="112" class="check" >Confirm the provider and result.</text>
+</g>
+<path d="M87 1323H119" stroke="#574586" stroke-width="2.5"/><circle cx="87" cy="1323" r="5.5" fill="#574586" stroke="#F4F7FA" stroke-width="2"/>
+<g transform="translate(0 1236)" color="#574586">
+<rect x="119" y="0" width="1417" height="174" rx="20" fill="#EFEBF7" stroke="#D0C5E5" stroke-width="2"/>
+<path d="M603 30v114" stroke="#D0C5E5" stroke-width="2"/>
+<rect x="1112" y="25" width="396" height="124" rx="12" fill="#F9FAFE"/>
+<rect x="1133" y="49" width="4" height="75" rx="2" fill="#8A9CC7"/>
+<text x="149" y="50" class="setting" >Mix</text>
+<g class="schema" aria-hidden="true"><rect x="207" y="83" width="35" height="35" rx="6" fill="#FFF"/><rect x="217" y="93" width="15" height="15" rx="2"/><path d="M218 83v-5m13 5v-5m11 16h5m-5 13h5m-16 11v5m-13-5v5m-11-16h-5m5-13h-5"/><path d="M333 101h31m-15.5-15.5v31" stroke-width="2.8"/><path d="M475 117a10 10 0 0 1-1-20 15 15 0 0 1 28-4 12 12 0 0 1 6 24z" fill="#FFF"/></g><text x="224" y="145" class="node-name" text-anchor="middle">Local model</text><text x="490" y="145" class="node-name" text-anchor="middle">Hosted agent</text>
+<text x="639" y="78" class="lead" >Pair local and hosted execution</text>
+<text x="639" y="112" class="detail" >Route work by capability.</text>
+<text x="1154" y="78" class="evidence" >Mixed execution</text>
+<text x="1154" y="112" class="check" >Confirm which work ran where.</text>
+</g>
+<text x="120" y="1454" class="note" >These options can be combined.</text>
+</svg>
