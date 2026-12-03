@@ -17,6 +17,12 @@ The proprietary Rust runtime is distributed as compiled wheels. This repository
 contains public demos, benchmark summaries, signed release metadata, license
 terms, and security contacts.
 
+## Request beta access
+
+Tokki's beta is in preparation. If you'd like to test it and share feedback,
+[request beta access on GitHub](https://github.com/jpmorard/tokki-public/issues/new?template=beta-request.yml).
+Tell us which operating system and coding agent you use and what you'd like to test.
+
 ## Try Tokki × AGILAB on Hugging Face
 
 **[Open the interactive demo →](https://huggingface.co/spaces/jpmorard/tokki)**

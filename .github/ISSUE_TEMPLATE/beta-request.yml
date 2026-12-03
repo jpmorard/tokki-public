@@ -1,0 +1,21 @@
+name: Request Tokki beta access
+description: Tell us what you would like to test in the upcoming Tokki beta.
+title: "Beta access request"
+body:
+  - type: markdown
+    attributes:
+      value: This request will be public. Share only information you can publish. Keep prompts, credentials, logs, and private code out of the issue.
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and coding agent
+      placeholder: macOS on Apple silicon, using Codex
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What would you like to test?
+      description: Describe your intended use and the feedback you could share.
+    validations:
+      required: true
